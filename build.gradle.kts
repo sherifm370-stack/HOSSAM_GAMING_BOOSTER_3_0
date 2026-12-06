@@ -1,0 +1,2 @@
+plugins { id("com.android.application"); id("org.jetbrains.kotlin.android") }
+android { namespace="com.hossam.booster"; compileSdk=35; defaultConfig { applicationId="com.hossam.booster"; minSdk=23; targetSdk=34; versionCode=3; versionName="3.0" } }
